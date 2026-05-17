@@ -1,0 +1,21 @@
+{
+  "name": "cre-price-snapshot-deploy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "compile": "hardhat --config ../hardhat.config.ts compile",
+    "deploy:sepolia": "hardhat --config ../hardhat.config.ts run scripts/deploy.ts --network sepolia"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^4.0.11",
+    "@types/node": "^20.0.0",
+    "ethers": "^6.0.0",
+    "hardhat": "^3.4.5",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0",
+    "dotenv": "^16.0.0"
+  }
+}

@@ -1,0 +1,19 @@
+# ==========================================================================
+# CRE project configuration
+# ==========================================================================
+# This file is the global configuration for the entire project.
+# Each target defines which RPC endpoints to use.
+#
+# CAUTION: If you replace the public RPC URL with a private one that contains
+# an API key, add this file to .gitignore to avoid committing the secret.
+# ==========================================================================
+
+staging-settings:
+  rpcs:
+    - chain-name: ethereum-testnet-sepolia
+      url: https://ethereum-sepolia-rpc.publicnode.com
+
+production-settings:
+  rpcs:
+    - chain-name: ethereum-testnet-sepolia
+      url: https://ethereum-sepolia-rpc.publicnode.com

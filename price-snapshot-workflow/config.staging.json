@@ -1,0 +1,13 @@
+{
+  "snapshotContractAddress": "0x80AF3cea8aa1C86753b33508FcEe33E6C099EC28",
+  "chainName": "ethereum-testnet-sepolia",
+  "gasLimit": "500000",
+  "authorizedEVMAddress": "",
+  "priceFeeds": {
+    "ETH":  "0x694AA1769357215DE4FAC081bf1f309aDC325306",
+    "BTC":  "0x1b44F3514812d835EB1BDB0acB33d3fA3351Ee43",
+    "LINK": "0xc59E3633BAAC79493d908e63626716e204A45EdF",
+    "BNB":  "0x14866185B1962B63C3Ea9E03Bc1da838bab34C19",
+    "SOL":  "0xc6AEad5D74Ff33FfAFb9C77a3b1b2B7cF72FF32e"
+  }
+}

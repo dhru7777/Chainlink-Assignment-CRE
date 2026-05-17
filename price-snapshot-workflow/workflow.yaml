@@ -1,0 +1,19 @@
+# ==========================================================================
+# Workflow configuration for price-snapshot-workflow
+# ==========================================================================
+
+staging-settings:
+  user-workflow:
+    workflow-name: "price-snapshot-workflow-staging"
+  workflow-artifacts:
+    workflow-path: "./main.ts"
+    config-path: "./config.staging.json"
+    secrets-path: ""
+
+production-settings:
+  user-workflow:
+    workflow-name: "price-snapshot-workflow-production"
+  workflow-artifacts:
+    workflow-path: "./main.ts"
+    config-path: "./config.production.json"
+    secrets-path: ""
